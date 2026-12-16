@@ -1,0 +1,17 @@
+[package]
+name = "feedparser"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+license = "MIT"
+authors = ["Bindles"]
+description = "RSS 2.0 and Atom 1.0 feed parsing shaped like feedparser."
+repository = "https://github.com/Bindles/feedparser"
+homepage = "https://bindles-rust-ports-7k5h3q.freebuff.site/docs/feedparser"
+readme = "README.md"
+keywords = ["rustports", "rust", "python"]
+categories = ["development-tools"]
+
+[dependencies]
+chrono = { version = "0.4", features = ["serde"] }
+thiserror = { version = "2" }
